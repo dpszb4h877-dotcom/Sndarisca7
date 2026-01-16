@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SNDARISCA7 Barbearia</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+}
+
+.logo {
+  max-width: 260px;
+  margin: 20px auto;
+}
+
+h1 {
+  color: #e60000;
+  margin-bottom: 10px;
+}
+
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+select, button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+}
+
+select {
+  background: #222;
+  color: #fff;
+}
+
+button {
+  background: #e60000;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1a1a;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- LOGO -->
+  <img src="logo.png" alt="SNDARISCA7" class="logo">
+
+  <h1>SNDARISCA7 BARBEARIA</h1>
+  <p>✂️ Corte • Barba • Completo</p>
+
+  <div class="card">
+    <h3>Escolha o serviço</h3>
+
+    <select id="servico">
+      <option value="">Selecione...</option>
+      <option value="Corte - R$20">Corte – R$20</option>
+      <option value="Barba - R$15">Barba – R$15</option>
+      <option value="Corte + Barba - R$30">Corte + Barba – R$30</option>
+    </select>
+
+    <button onclick="agendar()">AGENDAR NO WHATSAPP</button>
+  </div>
+
+  <div class="footer">
+    ⏰ Seg a Sáb • 08h às 18h<br>
+    📲 Atendimento rápido
+  </div>
+
+</div>
+
+<script>
+function agendar() {
+  var servico = document.getElementById("servico").value;
+
+  if (servico === "") {
+    alert("Escolha um serviço!");
+    return;
+  }
+
+  var mensagem = "Olá! Quero agendar um horário na barbearia SNDARISCA7.%0A%0AServiço: " + servico;
+  var telefone = "5586994436213";
+
+  window.open("https://wa.me/" + telefone + "?text=" + mensagem, "_blank");
+}
+</script>
+
+</body>
+</html>
